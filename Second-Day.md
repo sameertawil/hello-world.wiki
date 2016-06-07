@@ -1,0 +1,2 @@
+# Introduction 
+Today was a quite interesting day! My manager Otmane and Alex helped me get started on learing MediaWiki, getting started on gitHub, and much more. I really enjoy working with them because i have such a great team, they are wonderful and very easy to work with. I hope to gain more experience and knowledge from my team in the next few weeks!
